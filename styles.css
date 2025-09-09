@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-weight: 500;
+    background-color: #f5f5f5;
+    font-size: 13px;
+}
+
+div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    font-weight: 600;
+    padding: 10px 0px;
+}
+
+
+.profile {
+    display: flex;
+    align-items: center;
+
+}
+
+
+.name {
+    font-weight: 600;
+}
+
+.profileText {
+    display: flex;
+    align-items: flex-start;
+    padding-left: 10px;
+}
+
+.icon {
+    border-radius: 50%;
+    border: 1px solid white;
+    height: 30px;
+}
+
+#main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+#left-container,
+#left-upper-row,
+#left-lower-row {
+    display: flex;
+    flex-direction: column;
+}
+
+.card {
+    border-radius: 5px;
+    background-color: grey;
+    width: 90%;
+    margin: 10px;
+    padding: 20px;
+    box-shadow: 10px 10px 10px lightgrey;
+    transition: all 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.02);
+}
+
+#card1 {
+    background-color: #7a49c8;
+    color: white;
+    position: relative;
+}
+
+#card2 {
+    background-color: #47546a;
+    color: white;
+}
+
+#card3,
+#card5 {
+    background-color: white;
+    color: #48556aff;
+}
+
+#card4 {
+    background-color: #17212b;
+    color: white;
+}
+
+#quote {
+    display: none;
+
+}
+
+
+
+
+@media (min-width:567px) {
+    #main {
+        flex-direction: row;
+        max-width: 1024px;
+
+    }
+
+    .card {
+        align-self: stretch;
+        z-index: -2;
+    }
+
+    #left-container {
+        flex-direction: column;
+        flex-basis: 75%;
+    }
+
+    #left-upper-row,
+    #left-lower-row {
+        flex-direction: row;
+    }
+
+    #card1,
+    #card4 {
+        flex-basis: 65%;
+    }
+
+    #card2,
+    #card3 {
+        flex-basis: 35%;
+    }
+
+    #card5 {
+        flex-basis: 25%;
+    }
+
+    #quote {
+        display: inline;
+        position: absolute;
+        right: 15%;
+        top: 0;
+        z-index: -1;
+
+
+    }
+
+}
